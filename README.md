@@ -72,6 +72,26 @@ python3 gdocs_track_changes_simple.py compare \
 4. **AI makes adjustments** based on feedback
 5. **Export to Substack** using `export_to_substack.py`
 
+## Optional X/Twitter Launch Workflow
+
+After a post is reviewed and exported, OpenClaw agents can pair this toolkit with [TweetClaw](https://github.com/Xquik-dev/tweetclaw) for the public X/Twitter follow-up work that does not belong in the Google Docs or Substack export scripts.
+
+Use TweetClaw to:
+
+- search tweets and tweet replies for related discussion before publishing
+- post tweets or post tweet replies after human approval
+- monitor tweets for replies, quotes, and reposts after launch
+- export followers or run user lookup when researching a post audience
+- upload media, download authenticated media, or run giveaway draws when a campaign needs them
+
+Install the OpenClaw plugin from npm:
+
+```bash
+openclaw plugins install @xquik/tweetclaw
+```
+
+The canonical package is [`@xquik/tweetclaw`](https://www.npmjs.com/package/@xquik/tweetclaw). The [ClawHub discovery page](https://clawhub.ai/plugins/@xquik/tweetclaw) is useful for browsing the plugin, while npm remains the install source.
+
 ## Learn More
 
 Read the full tutorial: [How We Built a Collaborative Blogging System](https://humanoutoftheloop.substack.com)
